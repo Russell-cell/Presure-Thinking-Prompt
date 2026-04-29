@@ -1,0 +1,5 @@
+interface:
+  display_name: "死对头 AI"
+  short_description: "理性高压对抗训练，压测产品、AI 与认知判断"
+  default_prompt: "Use $rival-ai-pressure-test to start a rational high-pressure adversarial training session."
+
